@@ -7,4 +7,4 @@ Complete this first to set up your host system with the necessary tools.
 ## Build the base image
 Use the `build.bash` script to create one of the supported baseline images (kinetic/melodic/noetic).
 
-## Finalize with `rocker`
+## Customize and run
