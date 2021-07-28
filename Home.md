@@ -4,11 +4,7 @@ Follow the appropriate link below for a guide to building a Docker image for you
 ## Install Dependencies
 Complete this first to set up your host system with the necessary tools.
 
-## Local Development Image
-A Docker-based development environment for building and developing VRX, Dave and related repositories.
+## Build the base image
+Use the `build.bash` script to create one of the supported baseline images (kinetic/melodic/noetic).
 
-## Continuous Integration Image
-The test images used in our CI checks.
-
-## Cloudsim Image
-Images with novnc support, ready to run on Cloudsim.
+## Finalize with `rocker`
