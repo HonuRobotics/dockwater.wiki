@@ -8,7 +8,7 @@
 ## Step 3: Install Rocker
 * Install [Rocker](https://github.com/osrf/rocker) using one of the methods given in the official [installation instructions](https://github.com/osrf/rocker#installation) (either using `apt` with the Debian package or using `pip` install).
 
-Note that some use cases and `run.bash` options currently require installing the latest version of rocker using the instructions listed in the "Development" section. These include
+**Note**: Some use cases and `run.bash` options currently require installing the latest version of rocker using the instructions listed in the "Development" section. These include
 * experimental CUDA library support
 * overriding the local user name to produce the CI image
 * novnc
