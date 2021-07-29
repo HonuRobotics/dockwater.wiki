@@ -8,3 +8,4 @@ Complete this first to set up your host system with the necessary tools.
 Use the `build.bash` script to create one of the supported baseline images (kinetic/melodic/noetic).
 
 ## [Customize and run](https://github.com/Field-Robotics-Lab/dockwater/wiki/Customize-and-Run)
+Use the `run.bash` script to customize the base image for your use case.
