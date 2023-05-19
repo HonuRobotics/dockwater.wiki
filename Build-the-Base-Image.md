@@ -14,4 +14,3 @@ For example to build a Focal/Noetic/Gazebo11 image, run:
 ```
 ./build.bash noetic
 ```
-**Note**: While images are also available for melodic and kinetic, not all rocker options are supported on these distributions. In particular, the `--nvidia` option currently only works on noetic.
