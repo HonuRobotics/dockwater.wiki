@@ -14,8 +14,16 @@ sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main
 sudo apt install curl # if you haven't already installed curl
 curl -s https://raw.githubusercontent.com/ros/rosdistro/master/ros.asc | sudo apt-key add -
 ```
-    * **>= Ubuntu 22.04**: The rocker Debian 
+
+    * **>= Ubuntu 22.04**: The rocker Debian package is also included in the ROS 2 repositories.  The correlation between Ubuntu and ROS2 distributions is more complex - see [REP-2000](https://ros.org/reps/rep-2000.html).  From the [jassy install](https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debians.html)
+```
+sudo curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -o /usr/share/keyrings/ros-archive-keyring.gpg
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] http://packages.ros.org/ros2/ubuntu $(. /etc/os-release && echo $UBUNTU_CODENAME) main" | sudo tee /etc/apt/sources.list.d/ros2.list > /dev/null
+```
 * Install [Rocker](https://github.com/osrf/rocker) using one of the methods given in the official [installation instructions](https://github.com/osrf/rocker#installation) (either using `apt` with the Debian package or using `pip` install).
+```
+sudo apt install python3-rocker
+```
 
 **Note**: Some use cases and `run.bash` options currently require installing the latest version of rocker using the instructions listed in the "Development" section. These include
 * experimental CUDA library support
