@@ -12,6 +12,7 @@ Then tried running `nvidia-smi` and that failed with error `Failed to initialize
 
 ## Fix
 
-Followed instructions here https://stackoverflow.com/questions/72932940/failed-to-initialize-nvml-unknown-error-in-docker-after-few-hours
+* Followed instructions here https://stackoverflow.com/questions/72932940/failed-to-initialize-nvml-unknown-error-in-docker-after-few-hours
+* And, followed instructors here https://github.com/orgs/autowarefoundation/discussions/2965 to add `--devices /dev/dri` to the rocker call in dockwater.  See this commit: https://github.com/HonuRobotics/dockwater/commit/2757777d8d67deb80568e95dfbe42f6e2038abc6
 
 
